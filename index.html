@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A&amp;F Mart — Elevate Your Everyday Style | Luxury Fashion Pakistan</title>
+  <meta name="description" content="A&amp;F Mart by Arham &amp; Farhan — Pakistan's premier luxury fashion destination for heavyweight Hoodies, tailored Shirts, and signature Caps with Cash on Delivery nationwide.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>i
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <p>
+        <span class="announcement-highlight">Complimentary Delivery</span> across Pakistan on orders above &#8360; 8,000 &middot; Cash on Delivery Available
+      </p>
+      <div class="announcement-meta">
+        <a href="track-order.html">Track Order</a>
+        <a href="contact.html">Concierge</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button type="button" id="mobile-menu-open" class="mobile-menu-btn" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+        <a href="index.html" class="brand-logo" aria-label="A&F Mart Home">
+          <span class="brand-mark">A&amp;F</span>
+          <span class="brand-wordmark">
+            <span class="brand-name">A&amp;F Mart</span>
+            <span class="brand-tagline">Elevate Your Everyday Style</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop All</a>
+        <a href="shop.html?category=men" class="nav-link">Men</a>
+        <a href="shop.html?category=women" class="nav-link">Women</a>
+        <a href="shop.html?category=kids" class="nav-link">Kids</a>
+        <a href="shop.html?category=accessories" class="nav-link">Accessories</a>
+        <a href="shop.html?collection=new-arrivals" class="nav-link">New Arrivals</a>
+        <a href="shop.html?collection=best-sellers" class="nav-link">Best Sellers</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-search aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" data-open-account aria-label="Customer account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </button>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="icon-badge empty" data-wishlist-count>0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="icon-badge empty" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop"></div>
+    <aside class="mobile-drawer-panel" aria-label="Mobile Navigation">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="brand-name" style="font-size:1.25rem;">A&amp;F Mart</span>
+          <button type="button" id="mobile-menu-close" class="icon-btn" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav-list">
+          <a href="index.html">Home <span>&rarr;</span></a>
+          <a href="shop.html">Shop All <span>&rarr;</span></a>
+          <a href="shop.html?category=men">Men <span>&rarr;</span></a>
+          <a href="shop.html?category=women">Women <span>&rarr;</span></a>
+          <a href="shop.html?category=kids">Kids <span>&rarr;</span></a>
+          <a href="shop.html?category=accessories">Accessories <span>&rarr;</span></a>
+          <a href="shop.html?collection=new-arrivals">New Arrivals <span>&rarr;</span></a>
+          <a href="shop.html?collection=best-sellers">Best Sellers <span>&rarr;</span></a>
+          <a href="about.html">About Us <span>&rarr;</span></a>
+          <a href="contact.html">Contact Us <span>&rarr;</span></a>
+          <a href="track-order.html">Track Order <span>&rarr;</span></a>
+          <a href="faq.html">FAQ <span>&rarr;</span></a>
+        </nav>
+      </div>
+      <div style="padding-top:1.5rem; font-size:0.8rem; color:var(--color-muted);">
+        Pakistan Nationwide Delivery &middot; Cash on Delivery
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- Luxury Hero Banner -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero-luxury.jpg" alt="A&amp;F Mart luxury menswear overcoat and champagne silk evening dress editorial" loading="eager">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Atelier Collection 2027 &middot; Pakistan</span>
+          <h1 class="hero-title">Elevate Your <em>Everyday</em> Style</h1>
+          <p class="hero-desc">
+            Founded by Arham &amp; Farhan, A&amp;F Mart curates heavyweight French-terry hoodies, crisp tailored shirts, and structured signature caps delivered across Pakistan with Cash on Delivery.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-gold">Shop Now</a>
+            <a href="shop.html?collection=new-arrivals" class="btn btn-outline-light">Explore New Arrivals</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>120+ Cities</strong>
+              <span>Pakistan Delivery</span>
+            </div>
+            <div class="hero-stat">
+              <strong>COD &amp; PKR</strong>
+              <span>Pay at Doorstep</span>
+            </div>
+            <div class="hero-stat">
+              <strong>14 Days</strong>
+              <span>Hassle-Free Exchange</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Cards: Hoodies, Shirts, Caps & Collections -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Signature Lineup</span>
+            <h2 class="section-title">Hoodies, Shirts &amp; Caps</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">View All Collections</a>
+        </div>
+
+        <div class="category-grid">
+          <a href="shop.html?type=hoodies" class="category-card">
+            <img src="assets/images/prod-hoodie-tan.jpg" alt="Luxury Heavyweight Hoodies Collection" loading="lazy">
+            <div class="category-overlay">
+              <span class="category-tag">460 GSM French Terry</span>
+              <h3 class="category-name">Hoodies</h3>
+              <span class="category-cta">Shop Hoodies &rarr;</span>
+            </div>
+          </a>
+
+          <a href="shop.html?type=shirts" class="category-card">
+            <img src="assets/images/prod-shirt-cuffs.jpg" alt="Tailored Poplin &amp; Linen Shirts Collection" loading="lazy">
+            <div class="category-overlay">
+              <span class="category-tag">Poplin, Linen &amp; Supima</span>
+              <h3 class="category-name">Shirts</h3>
+              <span class="category-cta">Shop Shirts &rarr;</span>
+            </div>
+          </a>
+
+          <a href="shop.html?type=caps" class="category-card">
+            <img src="assets/images/prod-cap-tan.jpg" alt="Structured Twill &amp; Wool Caps Collection" loading="lazy">
+            <div class="category-overlay">
+              <span class="category-tag">Structured Headwear</span>
+              <h3 class="category-name">Caps</h3>
+              <span class="category-cta">Shop Caps &rarr;</span>
+            </div>
+          </a>
+
+          <a href="shop.html?collection=best-sellers" class="category-card">
+            <img src="assets/images/prod-hoodie-stool.jpg" alt="Best Selling Hoodies, Shirts &amp; Caps" loading="lazy">
+            <div class="category-overlay">
+              <span class="category-tag">Most Coveted</span>
+              <h3 class="category-name">Best Sellers</h3>
+              <span class="category-cta">Explore All &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Just Landed</span>
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Limited-batch international silhouettes and seasonal fabrics curated for the modern Pakistani wardrobe.</p>
+          </div>
+          <a href="shop.html?collection=new-arrivals" class="link-arrow">Shop New Arrivals</a>
+        </div>
+        <div id="home-new-arrivals" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Promotional Editorial Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-media">
+            <img src="assets/images/promo-atelier.jpg" alt="A&amp;F Mart Atelier cashmere knitwear, tailored coats and black leather tote" loading="lazy">
+          </div>
+          <div class="promo-body">
+            <span class="eyebrow">The Priv&eacute; Privilege</span>
+            <h2>Crafted Form, Effortless Presence</h2>
+            <p>
+              Enjoy complimentary nationwide courier delivery on orders above &#8360; 8,000 plus an exclusive 10% welcome privilege across our entire atelier catalog.
+            </p>
+            <div class="promo-code-box">
+              <span>Privilege Code:</span>
+              <strong>AF10</strong>
+            </div>
+            <div style="margin-top:2rem;">
+              <a href="shop.html" class="btn btn-gold">Claim Offer &amp; Shop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Most Coveted</span>
+            <h2 class="section-title">Best Sellers</h2>
+            <p class="section-subtitle">Signature staples beloved across Karachi, Lahore, and Islamabad for impeccable drape and lasting craftsmanship.</p>
+          </div>
+          <a href="shop.html?collection=best-sellers" class="link-arrow">Shop Best Sellers</a>
+        </div>
+        <div id="home-best-sellers" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Editorial Spotlight</span>
+            <h2 class="section-title">Trending Now</h2>
+          </div>
+          <a href="shop.html?sort=bestselling" class="link-arrow">Explore All Trending</a>
+        </div>
+        <div id="home-trending" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Us -->
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <span class="eyebrow">The A&amp;F Standard</span>
+          <h2 class="section-title">Why Shop With A&amp;F Mart</h2>
+          <p class="section-subtitle">Built by Arham &amp; Farhan to bridge international luxury aesthetics with reliable nationwide fulfillment in Pakistan.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3>Curated Luxury</h3>
+            <p>Every partner atelier is vetted for fabric weight, clean stitching, hardware finish, and timeless minimalist proportions.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3>Nationwide Pakistan Delivery</h3>
+            <p>Tracked express dispatch to Karachi, Lahore, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and 120+ cities.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Cash on Delivery</h3>
+            <p>Shop with complete peace of mind using transparent PKR pricing and convenient doorstep Cash on Delivery across Pakistan.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+              </svg>
+            </div>
+            <h3>14-Day Easy Exchange</h3>
+            <p>Generous 14-day size exchange and return window on unworn garments with original A&amp;F Mart tags intact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <span class="eyebrow">Clientele Voices</span>
+          <h2 class="section-title">Worn &amp; Celebrated Across Pakistan</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">&ldquo;The Sandstone Heavyweight Hoodie arrived in Lahore within 48 hours. The 460 GSM cotton fleece and hood structure rival luxury European labels.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Zainab &amp; Saad Malik</strong>
+                <span>Gulberg, Lahore</span>
+              </div>
+              <span>Verified Patron</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">&ldquo;Finally an online house in Pakistan with restrained elegance. The French-Cuff Poplin Shirt and Noir Essential Tee fit flawlessly.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Mehreen Raza</strong>
+                <span>Clifton, Karachi</span>
+              </div>
+              <span>Verified Patron</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="testimonial-quote">&ldquo;Ordered the Junior Heritage Zip Hoodie and Camel Twill Cap for Eid. Packaging, PKR pricing, and Cash on Delivery were seamless.&rdquo;</p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Usman Qureshi</strong>
+                <span>F-7, Islamabad</span>
+              </div>
+              <span>Verified Patron</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="eyebrow">Private Client List</span>
+            <h2 class="section-title" style="color:var(--color-cream); font-size:clamp(1.85rem, 3vw, 2.5rem);">
+              Receive Seasonal Lookbooks &amp; Priv&eacute; Drops
+            </h2>
+            <p style="color:rgba(250,248,245,0.74); margin-top:0.55rem; font-size:0.92rem;">
+              Join discerning patrons across Pakistan for early access to limited-edition arrivals.
+            </p>
+          </div>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <label for="home-newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="home-newsletter-email" class="newsletter-input" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color:var(--color-cream);">
+            <span class="brand-mark">A&amp;F</span>
+            <span class="brand-wordmark">
+              <span class="brand-name">A&amp;F Mart</span>
+              <span class="brand-tagline" style="color:var(--color-gold-light);">Elevate Your Everyday Style</span>
+            </span>
+          </a>
+          <p>
+            Founded by Arham &amp; Farhan, A&amp;F Mart brings refined luxury fashion, heritage silhouettes, and minimalist accessories to discerning wardrobes across Pakistan.
+          </p>
+          <p style="margin-top:0.85rem; color:var(--color-gold-light); font-size:0.84rem;">
+            concierge@afmart.pk &middot; Lahore &middot; Karachi &middot; Islamabad
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?category=men">Men</a></li>
+            <li><a href="shop.html?category=women">Women</a></li>
+            <li><a href="shop.html?category=kids">Kids</a></li>
+            <li><a href="shop.html?category=accessories">Accessories</a></li>
+            <li><a href="shop.html?collection=new-arrivals">New Arrivals</a></li>
+            <li><a href="shop.html?collection=best-sellers">Best Sellers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Care</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>House Policies</h4>
+          <ul class="footer-links">
+            <li><a href="shipping-policy.html">Shipping Policy</a></li>
+            <li><a href="refund-policy.html">Refund &amp; Exchange Policy</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="checkout.html">Demo Checkout</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 A&amp;F Mart &mdash; Founded by Arham &amp; Farhan. All rights reserved.</p>
+        <div class="payment-pills">
+          <span class="payment-pill">PKR (&#8360;)</span>
+          <span class="payment-pill">Cash on Delivery</span>
+          <span class="payment-pill">Pakistan Nationwide</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
