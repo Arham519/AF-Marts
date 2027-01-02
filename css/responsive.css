@@ -237,6 +237,11 @@
 
 /* Small Phones (<= 520px) */
 @media (max-width: 520px) {
+  .brand-logo-img {
+    height: 40px;
+    max-width: 140px;
+  }
+
   .brand-mark {
     width: 32px;
     height: 32px;

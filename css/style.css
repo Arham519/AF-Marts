@@ -420,6 +420,22 @@ ol {
   flex-shrink: 0;
 }
 
+.brand-logo-img {
+  height: 54px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
+}
+
+.site-footer .brand-logo-img {
+  height: 60px;
+  max-width: 210px;
+  background-color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
 .brand-mark {
   width: 38px;
   height: 38px;
@@ -816,6 +832,53 @@ ol {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: rgba(250, 248, 245, 0.72);
+}
+
+/* Homepage Graphic Cover Hero */
+.hero--cover {
+  display: block;
+  min-height: 0;
+  background-color: #0d0d0d;
+  color: var(--color-cream);
+}
+
+.hero-cover-media {
+  display: block;
+  width: 100%;
+  background-color: #0d0d0d;
+}
+
+.hero-cover-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.hero-cover-bar {
+  background: linear-gradient(180deg, #111111 0%, #0b0b0b 100%);
+  border-top: 1px solid rgba(184, 151, 88, 0.35);
+  border-bottom: 1px solid var(--border-dark);
+  padding-block: 1.35rem;
+}
+
+.hero-cover-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+}
+
+.hero-cover-bar .hero-actions {
+  margin-top: 0;
+}
+
+.hero-cover-bar .hero-stats {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+  gap: 1.75rem;
 }
 
 /* ==========================================================================
