@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="A&amp;F Mart Fashion House Logo">
+  <defs>
+    <linearGradient id="afSpectrum" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5722"/>
+      <stop offset="35%" stop-color="#FF9800"/>
+      <stop offset="65%" stop-color="#FFC107"/>
+      <stop offset="85%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2196F3"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="48" height="48" rx="2" stroke="url(#afSpectrum)" stroke-width="2"/>
+  <path d="M14 39L21.5 17H24.2L31.7 39H28.9L26.9 33H18.8L16.8 39H14ZM19.6 30.6H26.1L22.85 20.6L19.6 30.6Z" fill="currentColor"/>
+  <path d="M30.5 17H40.5V19.4H33.2V26.6H39.4V29H33.2V39H30.5V17Z" fill="#FF5722"/>
+  <text x="64" y="31" font-family="'Cormorant Garamond', Georgia, serif" font-size="25" font-weight="600" letter-spacing="4" fill="currentColor">A&amp;F MART</text>
+  <text x="65" y="45" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.5" fill="#2196F3">ELEVATE YOUR EVERYDAY STYLE</text>
+</svg>

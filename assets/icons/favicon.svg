@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="afFavGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5722"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="8" fill="#111827"/>
+  <rect x="5" y="5" width="54" height="54" rx="5" stroke="url(#afFavGrad)" stroke-width="2"/>
+  <path d="M15 45L24.5 19H28L37.5 45H34L31.5 38H21L18.5 45H15ZM22 35H30.5L26.25 23L22 35Z" fill="#FFFFFF"/>
+  <path d="M37 19H49V22H40.5V30.5H47.8V33.5H40.5V45H37V19Z" fill="#FFC107"/>
+  <circle cx="52" cy="52" r="4" fill="#2196F3"/>
+  <circle cx="12" cy="52" r="4" fill="#4CAF50"/>
+</svg>

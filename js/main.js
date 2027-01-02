@@ -510,9 +510,9 @@
     if (!Array.isArray(window.AF_PRODUCTS)) return;
 
     const sections = [
-      { id: 'home-new-arrivals', items: window.AF_PRODUCTS.filter((p) => p.isNew).slice(0, 4) },
-      { id: 'home-best-sellers', items: window.AF_PRODUCTS.filter((p) => p.isBestSeller).slice(0, 4) },
-      { id: 'home-trending', items: window.AF_PRODUCTS.filter((p) => p.isTrending).slice(0, 4) }
+      { id: 'home-new-arrivals', items: window.AF_PRODUCTS.filter((p) => p.isNew).slice(0, 8) },
+      { id: 'home-best-sellers', items: window.AF_PRODUCTS.filter((p) => p.isBestSeller).slice(0, 8) },
+      { id: 'home-trending', items: window.AF_PRODUCTS.filter((p) => p.isTrending).slice(0, 8) }
     ];
 
     sections.forEach(({ id, items }) => {
@@ -548,15 +548,21 @@
 
     const titleMap = {
       hoodies: ['Luxury Hoodies', 'Heavyweight 460 GSM French-terry pullovers and zip hoodies tailored for refined comfort.'],
-      shirts: ['Tailored Shirts', 'Crisp Egyptian cotton poplin dress shirts, airy linen tunics, and Supima essentials.'],
-      caps: ['Signature Caps', 'Structured cotton twill, wool baker, and monogram caps with timeless silhouettes.'],
-      men: ['Men’s Collection', 'Heavyweight hoodies, crisp poplin and linen shirts, and classic essentials for Pakistan.'],
-      women: ['Women’s Collection', 'Studio lounge hoodies, Supima tailored shirts, and wool baker caps.'],
-      kids: ['Kids Collection', 'Soft zip-up fleece hoodies and structured two-tone caps crafted for everyday comfort.'],
-      accessories: ['Signature Caps & Accessories', 'Structured twill and monogram caps crafted with brushed metal hardware.'],
-      'new-arrivals': ['New Arrivals', 'Freshly landed hoodies, tailored shirts, and caps in our seasonal release.'],
-      'best-sellers': ['Best Sellers', 'Our most coveted hoodies, shirts, and caps across Karachi, Lahore, and Islamabad.'],
-      all: ['Shop All Collections', 'Explore all A&F Mart hoodies, shirts, and signature caps, priced transparently in PKR.']
+      shirts: ['Tailored Shirts & Tees', 'Crisp Egyptian cotton poplin dress shirts, airy linen tunics, chambray, and Supima essentials.'],
+      caps: ['Signature Caps & Beanies', 'Structured cotton twill, wool baker, monogram caps, and knit beanies.'],
+      outerwear: ['Tailoring & Outerwear', 'Structured wool blazers, double-breasted suiting, overcoats, and junior mandarin jackets.'],
+      dresses: ['Evening & Silk Dresses', 'Bias-cut champagne liquid silk gowns and wrapped midi ensembles.'],
+      knitwear: ['Cashmere & Knitwear', 'Plush fisherman-ribbed cashmere and fine-knit sweaters.'],
+      bags: ['Luxury Leather Bags', 'Structured pebbled leather totes and gold-clasp top-handle handbags.'],
+      watches: ['Signature Timepieces', 'Minimalist brushed gold and obsidian leather-strap watches.'],
+      eyewear: ['Luxury Eyewear', 'Hand-finished Havana tortoiseshell sunglasses with UV400 protection.'],
+      men: ['Men’s Collection', 'Tailored blazers, wool overcoats, heavyweight hoodies, and crisp poplin & linen shirts.'],
+      women: ['Women’s Collection', 'Liquid-silk evening gowns, cashmere knits, studio lounge hoodies, and wool baker caps.'],
+      kids: ['Kids Collection', 'Tailored mandarin jackets, zip-up fleece hoodies, and structured two-tone caps.'],
+      accessories: ['Luxury Accessories', 'Structured leather handbags, brushed gold watches, tortoiseshell eyewear, and signature caps.'],
+      'new-arrivals': ['New Arrivals', 'Freshly landed tailoring, hoodies, shirts, silk dresses, and luxury accessories.'],
+      'best-sellers': ['Best Sellers', 'Our most coveted pieces across Karachi, Lahore, and Islamabad.'],
+      all: ['Shop All Collections', 'Explore all A&F Mart apparel, tailoring, headwear, and luxury accessories priced transparently in PKR.']
     };
 
     function updateBannerMeta() {
